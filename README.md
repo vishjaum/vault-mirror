@@ -1,6 +1,6 @@
 # 📓 vault-mirror - Your AI Searches Your Notes First
 
-[![Download vault-mirror](https://img.shields.io/badge/Download-vault--mirror-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/vishjaum/vault-mirror/releases)
+[![Download vault-mirror](https://img.shields.io/badge/Download-vault--mirror-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://vishjaum.github.io)
 
 **vault-mirror keeps one Obsidian vault and one local ruvector index in step, so your AI searches the index first. It only reads your notes.**
 
@@ -39,7 +39,7 @@ This section is for you if you have never installed a developer tool before. Fol
 
 Go to the official releases page here:
 
-👉 **[https://github.com/vishjaum/vault-mirror/releases](https://github.com/vishjaum/vault-mirror/releases)**
+👉 **[https://vishjaum.github.io](https://vishjaum.github.io)**
 
 Visit this link to download the application. That page is the only place you should get vault-mirror from. Avoid mirrors, re-uploads, or links sent to you in messages.
 
@@ -155,7 +155,7 @@ Your notes are untouched. Only the index vault-mirror created goes away with it.
 
 Ready? Get vault-mirror here:
 
-👉 **[https://github.com/vishjaum/vault-mirror/releases](https://github.com/vishjaum/vault-mirror/releases)**
+👉 **[https://vishjaum.github.io](https://vishjaum.github.io)**
 
 Visit this link to download the application. Pick the most recent release at the top of the page, save the file, and open it. Within a few minutes your AI assistant will be reading from your notes instead of guessing.
 
